@@ -29,7 +29,7 @@
     "preflight": "python3 scripts/preflight.py"
   },
   "dependencies": {
-    "viem": "^2.37.0"
+    "viem": "^2.58.10"
   },
   "devDependencies": {
     "@playwright/test": "^1.63.0",
